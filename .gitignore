@@ -1,0 +1,14 @@
+# Journaux et transcripts eventuellement copies dans le dossier
+*.log
+Init-WindowsClient11.log
+PS-Transcripts/
+
+# Etat de reprise (normalement sous %ProgramData%, jamais versionne)
+state.json
+
+# Artefacts OS / editeurs
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*~
